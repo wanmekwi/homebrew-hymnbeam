@@ -1,6 +1,6 @@
 cask "hymnbeam" do
-  version "0.8.2"
-  sha256 "6d2146a50ebdf20eef0a35a8af7a0ebc280a8bc3c7d40dfb5c6303b4f728c1f5"
+  version "0.8.3"
+  sha256 "d33319c5ff5a6fc49b2d3ad16929ed0a5a2efe5bd3b85e8b87e66346a4ec948f"
 
   url "https://github.com/wanmekwi/hymnbeam/releases/download/v#{version}/HymnBeam_#{version}_universal.dmg"
   name "HymnBeam"
